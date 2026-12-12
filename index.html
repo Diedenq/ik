@@ -100,6 +100,36 @@ footer{padding:10px 16px calc(50px + env(safe-area-inset-bottom,0px));border-top
 .fin .date{position:relative;display:inline-block;margin:16px 0 8px;padding:7px 22px;background:#c9a227;color:#3b2314;border-radius:24px;font:800 14px system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase}
 .fin .sign{position:relative;margin-top:14px;color:#c9a227;font:700 13px system-ui,sans-serif;letter-spacing:.3em;text-transform:uppercase}
 @media print{.greet{background:#fff;color:#000;border:2px solid #000;outline:none;box-shadow:none}.greet b,.greet span{color:#000}.fin{background:#fff;color:#000;border:2px solid #000;outline:none;box-shadow:none}.fin::before,.fin .sunm{display:none}.fin h2,.fin p,.fin .sign{color:#000}.fin .date{background:none;color:#000;border:1px solid #000}}
+
+/* phones & tablets: one column flowing down, more room */
+@media (max-width:900px),(hover:none) and (pointer:coarse) and (max-width:1100px){
+.tl{padding:30px 12px 70px;max-width:680px}
+.tl::before,.tl .fill{left:5px;width:2px;margin-left:0}
+.ev,.ev.r{width:100%;margin:0;padding:0 0 44px 24px;transform:translateY(28px)}
+.ev.in{transform:none}
+.ev::after,.ev.r::after{left:-12px;right:auto;top:24px;width:12px;height:12px;border-width:3px}
+.card{border-radius:18px}
+.card:hover{transform:none}
+.pic{height:84px;font-size:40px}
+.body{padding:20px 20px 22px}
+.y{font-size:28px}
+.card h3{margin:4px 0 8px;font-size:22px;line-height:1.25}
+.card p{font-size:16px;line-height:1.65}
+.tap{margin-top:14px;font-size:13px}
+.era{margin:58px 0 36px;padding:34px 20px}
+.era h2{font-size:clamp(28px,8.5vw,40px)}
+.era::before{font-size:96px;right:10px;top:-10px}
+.era p{font-size:17px}
+.hero{padding:28px 16px}
+.greet{padding:16px 18px}
+.fin{padding:46px 20px}
+.fin::before{font-size:150px}
+#m{align-items:flex-end;padding:0}
+.mb{max-width:none;border-radius:20px 20px 0 0;max-height:92dvh}
+.mt{padding:20px 20px calc(28px + env(safe-area-inset-bottom,0px))}
+.mt p{font-size:17px;line-height:1.75}
+.mp{height:110px;font-size:56px}
+}
 </style>
 </head>
 <body>
